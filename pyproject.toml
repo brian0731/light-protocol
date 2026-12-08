@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "light-protocol-mvp"
+version = "0.2.0"
+description = "The Light Protocol MVP: Human Sovereignty (Node 0) Guard, Cross-Platform Spec Exporter, Clarity Evaluator, and Local Console."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Brian Cheung (張廣輝)" }
+]
+keywords = ["ai-safety", "human-sovereignty", "light-protocol", "mcp-guard", "clarity-eval"]
+
+[project.scripts]
+node0 = "light_protocol_mvp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
